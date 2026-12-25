@@ -11,7 +11,7 @@ redirect_from:
 {% include pub-styles.html %}
 <div class="cv">
 <p><a href="{{ '/files/Lutz_Ryan_CV.pdf' | relative_url }}">Download CV (PDF)</a></p>
-{% include cv-section.html label="Education" items=site.data.cv.education %}
+{% include cv-education.html label="Education" items=site.data.cv.education %}
 
 <div class="cv-label">Publications</div>
 <div class="pub-sub">Under review</div>

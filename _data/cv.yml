@@ -1,10 +1,10 @@
 education:
-  - title: "M.S., Computer and Information Sciences"
-    org: "The Citadel"
-    location: "Cybersecurity specialization (NSA CAE-C)"
+  - org: "The Citadel"
+    title: "M.S., Computer and Information Sciences"
+    note: "Cybersecurity specialization · NSA Center of Academic Excellence in Cybersecurity (NSA CAE-C)"
     when: "Expected May 2027"
-  - title: "B.S., Computer Science; Minor in Neuroscience"
-    org: "University of North Carolina at Chapel Hill"
+  - org: "University of North Carolina at Chapel Hill"
+    title: "B.S., Computer Science; Minor in Neuroscience"
     when: "May 2025"
 
 research:

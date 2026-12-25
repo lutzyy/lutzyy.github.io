@@ -1,0 +1,11 @@
+<div class="cv-label">{{ include.label }}</div>
+{% for e in include.items %}
+<div class="cv-entry cv-edu">
+  <div class="cv-head">
+    <div class="cv-title">{{ e.org }}</div>
+    <div class="cv-when">{{ e.when }}</div>
+  </div>
+  <div class="cv-degree">{{ e.title }}</div>
+  {% if e.note %}<div class="cv-note">{{ e.note }}</div>{% endif %}
+</div>
+{% endfor %}
