@@ -28,7 +28,7 @@ redirect_from:
   <div class="pub-venue">Science Robotics</div>
 </div>
 
-{% include cv-section.html label="Research experience" items=site.data.cv.research %}
+{% include cv-research.html label="Research experience" items=site.data.cv.research %}
 {% include cv-section.html label="Professional experience" items=site.data.cv.professional %}
 {% include cv-section.html label="Certifications" items=site.data.cv.certifications %}
 </div>

@@ -10,7 +10,7 @@ education:
 research:
   - title: "Cyber-Physical Systems Researcher"
     advisor: "Prof. Marco Pavone"
-    org: "Stanford University, Autonomous Systems Laboratory"
+    org: "Stanford University, Autonomous Systems Lab"
     location: "Stanford, CA"
     when: "Jun 2026 – Present"
     bullets:
@@ -19,7 +19,7 @@ research:
       - "Built the benchmark evaluation framework, which scores each prompt modularly on quantitative and qualitative criteria, driving model improvement. Manuscript in preparation for Science Robotics."
   - title: "AI Security Researcher"
     advisor: "Profs. Gail Kaiser and Baishakhi Ray"
-    org: "Columbia University, ARISE Laboratory"
+    org: "Columbia University, ARISE Lab"
     location: "New York, NY"
     when: "Jun 2026 – Present"
     bullets:
@@ -27,9 +27,8 @@ research:
       - "Designed the system that sandboxed each agent environment during harness optimization and evaluation."
       - "Developed the harness comparison framework, which provided the basis for each round of iterative harness discovery and improvement."
       - "Evaluated and compared frontier and small LLMs: optimized harnesses improved pairwise detection accuracy by up to 23.3 points on the 202-pair validation set and 25.8 points on the held-out PrimeVul set (430 pairs), and harnesses optimized with Opus 4.6 transferred to Opus 5 for a 14.7-point gain without re-optimization."
-  - title: "Research Assistant"
-    org: "University of North Carolina at Chapel Hill"
-    location: "ML for Cyber-Physical Systems"
+  - title: "Machine Learning for Cyber-Physical Systems Research Assistant"
+    org: "UNC Chapel Hill"
     advisor: "Prof. Parasara Sridhar Duggirala"
     when: "Jul 2026 – Present"
     bullets:
