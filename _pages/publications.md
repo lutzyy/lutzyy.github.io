@@ -5,23 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-<style>
-  .pub-section {
-    margin: 2.5em 0 1em;
-    padding-bottom: 0.4em;
-    border-bottom: 1px solid currentColor;
-    font-size: 0.8em;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    opacity: 0.65;
-  }
-  .pub-section:first-of-type { margin-top: 2em; }
-  .pub { margin-bottom: 1.5em; }
-  .pub-title { font-size: 1.15em; font-weight: 700; line-height: 1.35; }
-  .pub-authors { margin-top: 0.3em; }
-  .pub-venue { margin-top: 0.2em; font-style: italic; opacity: 0.75; }
-</style>
+{% include pub-styles.html %}
 
 <div class="pub-section">Under review</div>
 <div class="pub">

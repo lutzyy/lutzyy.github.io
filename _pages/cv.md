@@ -22,13 +22,20 @@ Education
 
 Publications
 ======
-**Under review**
+{% include pub-styles.html %}
+<div class="pub-section">Under review</div>
+<div class="pub">
+  <div class="pub-title">MetaVul: Agentic Harness Discovery for Vulnerability Detection</div>
+  <div class="pub-authors">I. Ceka, A. Garg, <strong>R. Lutz</strong>, T. Zhang, R. Widyasari, G. Kaiser, and B. Ray</div>
+  <div class="pub-venue">International Conference on Learning Representations (ICLR), 2027</div>
+</div>
 
-1. I. Ceka, A. Garg, **R. Lutz**, T. Zhang, R. Widyasari, G. Kaiser, and B. Ray. *MetaVul: Agentic Harness Discovery for Vulnerability Detection.* Under review, International Conference on Learning Representations (ICLR), 2027.
-
-**In preparation**
-
-2. F. R. Holt, L. A. Pabon, **R. Lutz**, ..., and M. Pavone. *Structured World-State Reasoning for Agentic Robotic Search.* In preparation for *Science Robotics*.
+<div class="pub-section">In preparation</div>
+<div class="pub">
+  <div class="pub-title">Structured World-State Reasoning for Agentic Robotic Search</div>
+  <div class="pub-authors">F. R. Holt, L. A. Pabon, <strong>R. Lutz</strong>, ..., and M. Pavone</div>
+  <div class="pub-venue">Science Robotics</div>
+</div>
 
 Research experience
 ======
@@ -36,11 +43,11 @@ Research experience
   * Research supervisor: Prof. Marco Pavone
   * Designed and developed validation, testing, and quality-assurance systems for WORLDS, an agent that finds an object described in plain language: parallel reasoners ground the instruction against a structured world state seeded from OpenStreetMap and updated by onboard perception. WORLDS was the agent under test in HAVE WORLDS, an Air Force Test Pilot School project and the first flight test of semantic-based robotic search for search and rescue.
   * Built the CalCity benchmark dataset, an aerial language-grounding benchmark of more than 4,500 description–location pairs over a 137 km² mapped region: developed the simulation data-generation pipelines, generated target locations and natural-language prompts, and designed the dataset's labeling schema.
-  * Built the benchmark evaluation framework, which scores each prompt modularly on quantitative and qualitative criteria, driving model improvement. Manuscript in preparation for *Science Robotics* [2].
+  * Built the benchmark evaluation framework, which scores each prompt modularly on quantitative and qualitative criteria, driving model improvement. Manuscript in preparation for *Science Robotics*.
 
 * **AI Security Researcher**, Columbia University, Advanced Research in Software Engineering (ARISE) Laboratory. Jun 2026 – Present
   * Research supervisors: Prof. Gail Kaiser and Prof. Baishakhi Ray
-  * Designed and implemented core evaluation methodologies for MetaVul [1], a self-improving framework that discovers agent harnesses for LLM-based vulnerability detection, iteratively refining the scaffolding around code agents using feedback from paired vulnerable and patched functions.
+  * Designed and implemented core evaluation methodologies for MetaVul, a self-improving framework that discovers agent harnesses for LLM-based vulnerability detection, iteratively refining the scaffolding around code agents using feedback from paired vulnerable and patched functions.
   * Designed the system that sandboxed each agent environment during harness optimization and evaluation.
   * Developed the harness comparison framework, which provided the basis for each round of iterative harness discovery and improvement.
   * Evaluated and compared frontier and small LLMs: optimized harnesses improved pairwise detection accuracy by up to 23.3 points on the 202-pair validation set and 25.8 points on the held-out PrimeVul set (430 pairs), and harnesses optimized with Opus 4.6 transferred to Opus 5 for a 14.7-point gain without re-optimization.
