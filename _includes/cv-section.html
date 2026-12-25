@@ -1,12 +1,12 @@
 <div class="cv-label">{{ include.label }}</div>
 {% for e in include.items %}
 <div class="cv-entry">
-  <div class="cv-when">{{ e.when }}</div>
-  <div class="cv-what">
-    <div class="cv-title">{{ e.title }}</div>
-    {% if e.org %}<div class="cv-org">{{ e.org }}{% if e.location %} <span class="cv-loc">· {{ e.location }}</span>{% endif %}</div>{% endif %}
-    {% if e.note %}<div class="cv-note">{{ e.note }}</div>{% endif %}
-    {% if e.bullets %}<ul class="cv-bullets">{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+  <div class="cv-head">
+    <div class="cv-title">{{ e.title }}{% if e.advisor %} <span class="cv-advisor">· {{ e.advisor }}</span>{% endif %}</div>
+    <div class="cv-when">{{ e.when }}</div>
   </div>
+  {% if e.org %}<div class="cv-org">{{ e.org }}{% if e.location %} <span class="cv-loc">· {{ e.location }}</span>{% endif %}</div>{% endif %}
+  {% if e.note %}<div class="cv-note">{{ e.note }}</div>{% endif %}
+  {% if e.bullets %}<ul class="cv-bullets">{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
 </div>
 {% endfor %}

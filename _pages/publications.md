@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 {% include pub-styles.html %}
+<style>.page__title{display:none}</style>
 
 <div class="pub-section">Under review</div>
 <div class="pub">
