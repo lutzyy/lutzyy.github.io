@@ -1,5 +1,5 @@
 education:
-  - org: "The Citadel"
+  - org: "The Citadel, The Military College of South Carolina"
     title: "M.S., Computer and Information Sciences"
     note: "Cybersecurity specialization · NSA Center of Academic Excellence in Cybersecurity (NSA CAE-C)"
     when: "Expected May 2027"
@@ -10,7 +10,7 @@ education:
 research:
   - title: "Cyber-Physical Systems Researcher"
     advisor: "Prof. Marco Pavone"
-    org: "Stanford University, Autonomous Systems Lab"
+    org: "Stanford University, Autonomous Systems Lab (ASL)"
     location: "Stanford, CA"
     when: "Jun 2026 – Present"
     bullets:
@@ -19,7 +19,7 @@ research:
       - "Built the benchmark evaluation framework, which scores each prompt modularly on quantitative and qualitative criteria, driving model improvement. Manuscript in preparation for Science Robotics."
   - title: "AI Security Researcher"
     advisor: "Profs. Gail Kaiser and Baishakhi Ray"
-    org: "Columbia University, ARISE Lab"
+    org: "Columbia University, ARISE (Advanced Research in Software Engineering) Lab"
     location: "New York, NY"
     when: "Jun 2026 – Present"
     bullets:

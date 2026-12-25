@@ -2,7 +2,7 @@
 {% for e in include.items %}
 <div class="cv-entry">
   <div class="cv-head">
-    <div class="cv-title cv-org-first">{{ e.org }}{% if e.advisor %} <span class="cv-advisor">· {{ e.advisor }}</span>{% endif %}</div>
+    <div class="cv-title cv-org-first">{{ e.org }}{% if e.advisor %} <span class="cv-advisor">{{ e.advisor }}</span>{% endif %}</div>
     <div class="cv-when">{{ e.when }}</div>
   </div>
   <div class="cv-degree">{{ e.title }}</div>
