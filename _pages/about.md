@@ -16,5 +16,3 @@ My research sits at the intersection of AI, security, and autonomous systems. I 
 - **UNC Chapel Hill** (Prof. Parasara Sridhar Duggirala), on learning-guided falsification of closed-loop control systems.
 
 I also work as a Software Systems Engineer at Modus21 in Charleston, building defense software.
-
-You can find the details on my [CV](/cv/) or [download it as a PDF](/files/Lutz_Ryan_CV.pdf).

@@ -25,11 +25,10 @@ author:
   # Biographic information
   avatar           : "profile.jpg"
   name             : "Ryan Lutz"
-  bio              : "M.S. student in Computer and Information Sciences (Cybersecurity) at The Citadel. AI security, autonomous systems, and cyber-physical systems research."
+  bio              : "AI security, autonomous systems, and cyber-physical systems research."
   location         : "Charleston, SC"
   employer         : "The Citadel"
   uri              : # URL
-  email            : "ryan.lutzy@gmail.com"
   email_student    : "rlutz@student.citadel.edu" 
 
   # Academic websites
