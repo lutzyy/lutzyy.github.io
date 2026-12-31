@@ -4,7 +4,7 @@ title: "Connect & Collaborate"
 author_profile: true
 ---
 
-I'm always looking to meet people interested in robotics and autonomous systems, trustworthy AI, safety-critical systems, and AI security.
+I'm always looking to meet like-minded, motivated individuals who share an interest in robotics and autonomous systems, trustworthy AI, safety-critical systems, and AI security.
 
 ## Ways to work together
 
