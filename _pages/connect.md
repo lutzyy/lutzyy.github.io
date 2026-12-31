@@ -9,7 +9,7 @@ I'm always looking to meet like-minded, motivated individuals who share an inter
 ## Ways to work together
 
 - **Research collaboration** on any of the areas listed above.
-- **Questions about my work.** If you’ve read something of mine, I’m happy to talk about it.
+- **Questions about my work** If you’ve read something of mine, I’m happy to talk about it.
 - **Students and early-career researchers** curious about research, grad school, or cybersecurity at The Citadel.
 
 ## Get in touch
