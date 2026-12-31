@@ -8,8 +8,8 @@ I'm always looking to meet people interested in robotics and autonomous systems,
 
 ## Ways to work together
 
-- **Research collaboration** on AI security, LLM-based vulnerability detection, and validation and testing of autonomous agents.
-- **Questions about my work.** If you've read something of mine, I'm happy to talk through it.
+- **Research collaboration** on any of the areas listed above.
+- **Questions about my work.** If you’ve read something of mine, I’m happy to talk about it.
 - **Students and early-career researchers** curious about research, grad school, or cybersecurity at The Citadel.
 
 ## Get in touch
