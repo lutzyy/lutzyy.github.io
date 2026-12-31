@@ -4,7 +4,7 @@ title: "Connect & Collaborate"
 author_profile: true
 ---
 
-I'm always glad to hear from people interested in AI security, autonomous systems, and cyber-physical systems research, whether you want to collaborate, ask about my work, or just connect.
+I'm always looking to meet people interested in robotics and autonomous systems, trustworthy AI, safety-critical systems, and AI security.
 
 ## Ways to work together
 
