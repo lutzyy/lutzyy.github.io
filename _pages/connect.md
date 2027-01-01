@@ -14,8 +14,4 @@ I mentor aspiring researchers and lead research and development teams. I’m als
 
 ## Get in touch
 
-- **Book a time:** [Schedule a 30-minute call](https://calendly.com/ryan-lutzy/30min)
-- **Email:** [rlutz@student.citadel.edu](mailto:rlutz@student.citadel.edu)
-- **LinkedIn:** [ryan-lutz000](https://www.linkedin.com/in/ryan-lutz000)
-
-Pick a time on my calendar if that's easiest, or send an email with a few lines about what you have in mind.
+Reach out to my assistant Kate ([kate@getquala.com](mailto:kate@getquala.com)) to get a time on the calendar.
