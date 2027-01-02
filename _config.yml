@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Ryan Lutz"
 title_separator          : "-"
 name                     : &name "Ryan Lutz"
-description              : &description "Ryan Lutz's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Ryan Lutz is an M.S. student at The Citadel researching robotics, autonomy, trustworthy AI, cyber-physical systems, and AI security."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://lutzyy.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -129,7 +129,7 @@ atom_feed:
 
 
 # SEO Related
-google_site_verification :
+google_site_verification : "rJ5Ks508KZWV9mlbeBSBtliyRMcINucJOvpd0hgnBWI"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
